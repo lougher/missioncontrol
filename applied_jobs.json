@@ -1210,7 +1210,8 @@
           "inMailSubject": "Choco Account Executive application",
           "inMailMessage": "Hi Ryan,\n\nI applied for the above role and wanted to put a face to the application:\n\n[PASTE LOOM LINK]\n\nIf it looks relevant, could you point me in the right direction?\n\nThanks so much,\n\nPhil"
         }
-      ]
+      ],
+      "finished": true
     },
     {
       "id": "applied-linkedin-4496037998",
@@ -1258,13 +1259,33 @@
       "status": "Applied",
       "listingUrl": "https://www.linkedin.com/jobs/view/4496324299/",
       "listingTitle": "Account Executive, Commercial",
-      "availability": "unknown",
+      "availability": "open",
       "availabilityCheckedAt": "2026-12-03",
-      "availabilityNote": "LinkedIn page loaded on 3 Dec 2026 with an Apply control, but the official SpaceX Greenhouse feed showed no London opening and the listing copy refers to SpaceXSI, Grok, X, Colossus and Cursor. Employer confirmation is required before outreach.",
-      "note": "The LinkedIn listing is published under SpaceX, while its description refers to SpaceXSI and selling Cursor to software-development teams. This employer/product inconsistency is preserved rather than resolved by inference.",
-      "outreachGap": "Both outreach contact types are unavailable: the LinkedIn listing conflicts with SpaceX’s official jobs feed and mixes SpaceX, SpaceXSI and Cursor branding. No functional leader or recruiter can be safely tied to this vacancy without direct employer confirmation.",
-      "outreachContacts": [],
-      "employerCareersUrl": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs"
+      "availabilityNote": "Verified live on 3 Dec 2026 through the employer link attached to LinkedIn: SpaceX Global Greenhouse job 8962892002, Account Executive, Commercial, London, England.",
+      "note": "Verified SpaceX Super Intelligence commercial role selling Cursor to development teams. The employer uses a separate SpaceX Global Greenhouse board for international roles.",
+      "outreachContacts": [
+        {
+          "name": "Leighton Bellamore",
+          "title": "Regional Director at SpaceX SI",
+          "url": "https://www.linkedin.com/in/leighton-bellamore-48b32a47/",
+          "type": "Relevant UK regional functional leader",
+          "confidence": "Very high",
+          "evidence": "Authenticated LinkedIn profile identifies Leighton as London-based Regional Director at SpaceX SI, with current UK and Ireland SpaceX Super Intelligence activity. This matches the London commercial function and geography; direct hiring ownership is not inferred.",
+          "inMailSubject": "SpaceX Commercial AE application",
+          "inMailMessage": "Hi Leighton,\n\nI applied for the above role and wanted to put a face to the application:\n\n[PASTE LOOM LINK]\n\nIf it looks relevant, could you point me in the right direction?\n\nThanks so much,\n\nPhil"
+        },
+        {
+          "name": "Shakira P.",
+          "title": "EMEA hiring contact at SpaceX Super Intelligence",
+          "url": "https://www.linkedin.com/in/shakirapayne/",
+          "type": "Recruitment-side EMEA contact",
+          "confidence": "High",
+          "evidence": "Authenticated LinkedIn profile identifies Shakira at SpaceX Super Intelligence in the UK. Her visible post says she was the first EMEA hire and invites people interested in pre- or post-sales opportunities to message her. Direct ownership of this specific vacancy is not inferred.",
+          "inMailSubject": "SpaceX Commercial AE application",
+          "inMailMessage": "Hi Shakira,\n\nI applied for the above role and wanted to put a face to the application:\n\n[PASTE LOOM LINK]\n\nIf it looks relevant, could you point me in the right direction?\n\nThanks so much,\n\nPhil"
+        }
+      ],
+      "employerListingUrl": "https://job-boards.greenhouse.io/spacexglobal/jobs/8962892002"
     }
   ]
 }
