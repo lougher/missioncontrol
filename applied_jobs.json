@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-12-03T15:44:43Z",
   "jobs": [
     {
       "age": "1 month ago",
@@ -974,7 +974,8 @@
           "inMailSubject": "LandTech AE application",
           "inMailMessage": "Hi Jess,\n\nI applied for the above role and wanted to put a face to the application:\n\n[PASTE LOOM LINK]\n\nIf it looks relevant, could you point me in the right direction?\n\nThanks so much,\n\nPhil"
         }
-      ]
+      ],
+      "finished": true
     },
     {
       "id": "applied-linkedin-4495202640",
@@ -1009,7 +1010,8 @@
           "inMailSubject": "ABB Data Centre BDM application",
           "inMailMessage": "Hi Ryan,\n\nI applied for the above role and wanted to put a face to the application:\n\n[PASTE LOOM LINK]\n\nIf it looks relevant, could you point me in the right direction?\n\nThanks so much,\n\nPhil"
         }
-      ]
+      ],
+      "finished": true
     },
     {
       "id": "applied-linkedin-4495300277",
@@ -1036,7 +1038,8 @@
           "inMailSubject": "Katapult Senior AI & Cloud AE application",
           "inMailMessage": "Hi Max,\n\nI applied for the above role and wanted to put a face to the application:\n\n[PASTE LOOM LINK]\n\nIf it looks relevant, could you point me in the right direction?\n\nThanks so much,\n\nPhil"
         }
-      ]
+      ],
+      "finished": true
     },
     {
       "id": "applied-linkedin-4495509204",
@@ -1062,7 +1065,8 @@
           "inMailSubject": "Smart Bricks B2C Sales Executive application",
           "inMailMessage": "Hi Alexander,\n\nI applied for the above role and wanted to put a face to the application:\n\n[PASTE LOOM LINK]\n\nIf it looks relevant, could you point me in the right direction?\n\nThanks so much,\n\nPhil"
         }
-      ]
+      ],
+      "finished": true
     },
     {
       "id": "applied-linkedin-4490529040",
@@ -1097,7 +1101,170 @@
           "inMailSubject": "Salesforce Marketing Cloud AE application",
           "inMailMessage": "Hi Megan,\n\nI applied for the above role and wanted to put a face to the application:\n\n[PASTE LOOM LINK]\n\nIf it looks relevant, could you point me in the right direction?\n\nThanks so much,\n\nPhil"
         }
+      ],
+      "finished": true
+    },
+    {
+      "id": "applied-linkedin-4425914200",
+      "age": "Applied 3 Dec 2026",
+      "company": "Ramp",
+      "role": "Account Executive",
+      "route": "Application submitted on Ramp company site from LinkedIn listing",
+      "status": "Applied",
+      "listingUrl": "https://www.linkedin.com/jobs/view/4425914200/",
+      "listingTitle": "Account Executive",
+      "availability": "open",
+      "availabilityCheckedAt": "2026-12-03",
+      "availabilityNote": "Exact authenticated LinkedIn listing loaded on 3 Dec 2026, showed Applied on company site and no closure notice",
+      "outreachContacts": [
+        {
+          "name": "Michael Mulqueen",
+          "title": "UK & Europe GTM at Ramp",
+          "url": "https://www.linkedin.com/in/michael-mulqueen-521061138/",
+          "type": "Relevant UK & Europe GTM contact",
+          "confidence": "High",
+          "evidence": "Authenticated LinkedIn search identifies Michael in London with an explicit UK & Europe GTM remit at Ramp, matching this London Account Executive role focused on European expansion. Direct hiring ownership is not inferred.",
+          "inMailSubject": "Ramp Account Executive application",
+          "inMailMessage": "Hi Michael,\n\nI applied for the above role and wanted to put a face to the application:\n\n[PASTE LOOM LINK]\n\nIf it looks relevant, could you point me in the right direction?\n\nThanks so much,\n\nPhil"
+        },
+        {
+          "name": "Jody Chandler",
+          "title": "GTM Talent Partner at Ramp (via Strive)",
+          "url": "https://www.linkedin.com/in/jody-chandler-gtmheadhunter/",
+          "type": "HR/recruitment contact",
+          "confidence": "Very high",
+          "evidence": "Authenticated LinkedIn search identifies Jody as a Manchester-based GTM Talent Partner working for Ramp via Strive. This matches the applied GTM function and UK geography; direct ownership of this vacancy is not inferred.",
+          "inMailSubject": "Ramp Account Executive application",
+          "inMailMessage": "Hi Jody,\n\nI applied for the above role and wanted to put a face to the application:\n\n[PASTE LOOM LINK]\n\nIf it looks relevant, could you point me in the right direction?\n\nThanks so much,\n\nPhil"
+        }
+      ],
+      "employerListingUrl": "https://jobs.ashbyhq.com/ramp/1515fe6d-1d8e-475b-a5ee-cefe43e78cb7"
+    },
+    {
+      "id": "applied-linkedin-4491395035",
+      "age": "Applied 3 Dec 2026",
+      "company": "Deliverect",
+      "role": "Account Executive",
+      "route": "Application submitted on Deliverect company site from LinkedIn listing",
+      "status": "Applied",
+      "listingUrl": "https://www.linkedin.com/jobs/view/4491395035/",
+      "listingTitle": "Account Executive",
+      "availability": "open",
+      "availabilityCheckedAt": "2026-12-03",
+      "availabilityNote": "Exact authenticated LinkedIn listing loaded on 3 Dec 2026, showed Applied on company site and no closure notice",
+      "outreachContacts": [
+        {
+          "name": "Joe Heather",
+          "title": "Regional General Manager - Northern Europe at Deliverect",
+          "url": "https://www.linkedin.com/in/joe-heather-0a896563/",
+          "type": "Relevant Northern Europe functional leader",
+          "confidence": "Very high",
+          "evidence": "Authenticated LinkedIn search identifies Joe as Deliverect’s London-based Regional General Manager for Northern Europe. The applied role acquires UK small and mid-sized hospitality customers, so his visible region and commercial remit align; direct hiring ownership is not inferred.",
+          "inMailSubject": "Deliverect Account Executive application",
+          "inMailMessage": "Hi Joe,\n\nI applied for the above role and wanted to put a face to the application:\n\n[PASTE LOOM LINK]\n\nIf it looks relevant, could you point me in the right direction?\n\nThanks so much,\n\nPhil"
+        },
+        {
+          "name": "Louise Cotter",
+          "title": "Global Lead - Talent Acquisition at Deliverect",
+          "url": "https://www.linkedin.com/in/louise-cotter/",
+          "type": "HR/recruitment contact",
+          "confidence": "High",
+          "evidence": "Authenticated LinkedIn search identifies Louise as Deliverect’s Global Talent Acquisition Lead based in England. Her profile does not name this vacancy, so direct recruiting ownership is not inferred.",
+          "inMailSubject": "Deliverect Account Executive application",
+          "inMailMessage": "Hi Louise,\n\nI applied for the above role and wanted to put a face to the application:\n\n[PASTE LOOM LINK]\n\nIf it looks relevant, could you point me in the right direction?\n\nThanks so much,\n\nPhil"
+        }
+      ],
+      "note": "The displayed LinkedIn title is Account Executive; the description calls it a Mid-Market Account Executive focused on small and mid-sized restaurant and hospitality businesses.",
+      "employerCareersUrl": "https://www.deliverect.com/en/careers"
+    },
+    {
+      "id": "applied-linkedin-4494915941",
+      "age": "Applied 3 Dec 2026",
+      "company": "Choco",
+      "role": "Account Executive",
+      "route": "Application submitted on Choco company site from LinkedIn listing",
+      "status": "Applied",
+      "listingUrl": "https://www.linkedin.com/jobs/view/4494915941/",
+      "listingTitle": "Account Executive",
+      "availability": "open",
+      "availabilityCheckedAt": "2026-12-03",
+      "availabilityNote": "Exact authenticated LinkedIn listing loaded on 3 Dec 2026, showed Applied on company site and no closure notice",
+      "outreachContacts": [
+        {
+          "name": "Bethan M.",
+          "title": "Head of Sales, EMEA at Choco",
+          "url": "https://www.linkedin.com/in/bethanmoyse/",
+          "type": "Relevant EMEA sales leader",
+          "confidence": "Very high",
+          "evidence": "Authenticated LinkedIn search identifies Bethan as Choco’s UK-based Head of Sales, EMEA. The applied role wins new UKI food-distributor customers, matching her function and region; direct hiring ownership is not inferred.",
+          "inMailSubject": "Choco Account Executive application",
+          "inMailMessage": "Hi Bethan,\n\nI applied for the above role and wanted to put a face to the application:\n\n[PASTE LOOM LINK]\n\nIf it looks relevant, could you point me in the right direction?\n\nThanks so much,\n\nPhil"
+        },
+        {
+          "name": "Ryan Boyd",
+          "title": "People Business Partner - GTM & Talent at Choco",
+          "url": "https://www.linkedin.com/in/ryan-boyd-talentacquisition/",
+          "type": "Named job poster / HR-recruitment contact",
+          "confidence": "Very high",
+          "evidence": "The exact vacancy publicly names Ryan as the job poster. Authenticated LinkedIn search identifies him as Choco’s People Business Partner for GTM & Talent. Direct ownership beyond the named poster evidence is not inferred.",
+          "inMailSubject": "Choco Account Executive application",
+          "inMailMessage": "Hi Ryan,\n\nI applied for the above role and wanted to put a face to the application:\n\n[PASTE LOOM LINK]\n\nIf it looks relevant, could you point me in the right direction?\n\nThanks so much,\n\nPhil"
+        }
       ]
+    },
+    {
+      "id": "applied-linkedin-4496037998",
+      "age": "Applied 3 Dec 2026",
+      "company": "Axle Energy",
+      "role": "Commercial",
+      "route": "Application submitted on Axle Energy company site from LinkedIn listing",
+      "status": "Applied",
+      "listingUrl": "https://www.linkedin.com/jobs/view/4496037998/",
+      "listingTitle": "Commercial",
+      "availability": "open",
+      "availabilityCheckedAt": "2026-12-03",
+      "availabilityNote": "Exact authenticated LinkedIn listing loaded on 3 Dec 2026, showed Applied on company site and no closure notice",
+      "note": "The listing is a broad founding-style commercial role owning new business, GTM strategy, onboarding and ongoing commercial relationships; published compensation is £75,000-£200,000.",
+      "outreachContacts": [
+        {
+          "name": "Karl Bach",
+          "title": "Co-founder & CEO at Axle Energy",
+          "url": "https://www.linkedin.com/in/karlbach/",
+          "type": "Relevant company and commercial leader",
+          "confidence": "High",
+          "evidence": "Authenticated LinkedIn search identifies Karl as Axle Energy’s London-based Co-founder and CEO and explicitly notes that the company is hiring. The role is tasked with defining sales and GTM at Axle; direct hiring ownership is not inferred.",
+          "inMailSubject": "Axle Energy Commercial application",
+          "inMailMessage": "Hi Karl,\n\nI applied for the above role and wanted to put a face to the application:\n\n[PASTE LOOM LINK]\n\nIf it looks relevant, could you point me in the right direction?\n\nThanks so much,\n\nPhil"
+        },
+        {
+          "name": "Ole Heidelk",
+          "title": "People & Talent at Axle Energy",
+          "url": "https://www.linkedin.com/in/ohei/",
+          "type": "HR/recruitment contact",
+          "confidence": "High",
+          "evidence": "Authenticated LinkedIn search identifies Ole in the UK with a current People & Talent role at Axle Energy. His profile does not name this vacancy, so direct recruiting ownership is not inferred.",
+          "inMailSubject": "Axle Energy Commercial application",
+          "inMailMessage": "Hi Ole,\n\nI applied for the above role and wanted to put a face to the application:\n\n[PASTE LOOM LINK]\n\nIf it looks relevant, could you point me in the right direction?\n\nThanks so much,\n\nPhil"
+        }
+      ],
+      "employerListingUrl": "https://jobs.ashbyhq.com/axle-careers/b8defe23-9f66-48e8-90a5-a18c1345f06a"
+    },
+    {
+      "id": "applied-linkedin-4496324299",
+      "age": "Applied 3 Dec 2026",
+      "company": "SpaceX",
+      "role": "Account Executive, Commercial",
+      "route": "Application submitted from LinkedIn listing",
+      "status": "Applied",
+      "listingUrl": "https://www.linkedin.com/jobs/view/4496324299/",
+      "listingTitle": "Account Executive, Commercial",
+      "availability": "unknown",
+      "availabilityCheckedAt": "2026-12-03",
+      "availabilityNote": "LinkedIn page loaded on 3 Dec 2026 with an Apply control, but the official SpaceX Greenhouse feed showed no London opening and the listing copy refers to SpaceXSI, Grok, X, Colossus and Cursor. Employer confirmation is required before outreach.",
+      "note": "The LinkedIn listing is published under SpaceX, while its description refers to SpaceXSI and selling Cursor to software-development teams. This employer/product inconsistency is preserved rather than resolved by inference.",
+      "outreachGap": "Both outreach contact types are unavailable: the LinkedIn listing conflicts with SpaceX’s official jobs feed and mixes SpaceX, SpaceXSI and Cursor branding. No functional leader or recruiter can be safely tied to this vacancy without direct employer confirmation.",
+      "outreachContacts": [],
+      "employerCareersUrl": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs"
     }
   ]
 }
