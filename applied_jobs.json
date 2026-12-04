@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T15:44:43Z",
+  "updatedAt": "2026-12-04T16:03:00Z",
   "jobs": [
     {
       "age": "1 month ago",
@@ -1286,6 +1286,154 @@
         }
       ],
       "employerListingUrl": "https://job-boards.greenhouse.io/spacexglobal/jobs/8962892002"
+    },
+    {
+      "id": "applied-linkedin-4481745657",
+      "age": "Applied 4 Dec 2026",
+      "company": "Verkada",
+      "role": "Account Executive, EMEA",
+      "route": "Application submitted on Verkada company site from LinkedIn listing",
+      "status": "Applied",
+      "listingUrl": "https://www.linkedin.com/jobs/view/4481745657/",
+      "listingTitle": "Account Executive, EMEA",
+      "availability": "open",
+      "availabilityCheckedAt": "2026-12-04",
+      "availabilityNote": "Verified live on LinkedIn and through the exact linked Verkada Greenhouse record on 4 Dec 2026.",
+      "employerListingUrl": "https://job-boards.greenhouse.io/verkada/jobs/5268248007",
+      "note": "London mid-market full-cycle sales role. The listing explicitly asks for fluency in Italian, Spanish, Portuguese, Hebrew or Catalan in addition to daily Old Street office attendance.",
+      "outreachContacts": [
+        {
+          "name": "Sarah Reilert",
+          "title": "Senior Director of Sales, UK at Verkada",
+          "url": "https://www.linkedin.com/in/sarah-reilert-967182a0/",
+          "type": "Relevant UK sales decision-maker",
+          "confidence": "High",
+          "evidence": "Authenticated LinkedIn evidence identifies Sarah as Verkada's London-based Senior Director of Sales, UK, following UKI sales leadership roles. This aligns directly with the role's sales function and geography; direct hiring ownership is not inferred.",
+          "inMailSubject": "Verkada EMEA AE application",
+          "inMailMessage": "Hi Sarah,\n\nI applied for the above role and wanted to put a face to the application:\n\n[PASTE LOOM LINK]\n\nIf it looks relevant, could you point me in the right direction?\n\nThanks so much,\n\nPhil"
+        },
+        {
+          "name": "Eve Bennett",
+          "title": "Talent Acquisition at Verkada",
+          "url": "https://www.linkedin.com/in/eve-bennett-518926160/",
+          "type": "HR/recruitment contact",
+          "confidence": "High",
+          "evidence": "Authenticated LinkedIn evidence identifies Eve as a London-based Verkada sales recruiter working on EMEA talent strategy and Account Executive hiring. Direct ownership of this vacancy is not inferred.",
+          "inMailSubject": "Verkada EMEA AE application",
+          "inMailMessage": "Hi Eve,\n\nI applied for the above role and wanted to put a face to the application:\n\n[PASTE LOOM LINK]\n\nIf it looks relevant, could you point me in the right direction?\n\nThanks so much,\n\nPhil"
+        }
+      ]
+    },
+    {
+      "id": "applied-linkedin-4498255529",
+      "age": "Applied 4 Dec 2026",
+      "company": "Mistral",
+      "role": "Account Executive, Digital Natives",
+      "route": "Application submitted on Mistral company site from LinkedIn listing",
+      "status": "Applied",
+      "listingUrl": "https://www.linkedin.com/jobs/view/4498255529/",
+      "listingTitle": "Account Executive, Digital Natives",
+      "availability": "open",
+      "availabilityCheckedAt": "2026-12-04",
+      "availabilityNote": "Verified live on LinkedIn and through the exact linked Mistral Ashby record on 4 Dec 2026.",
+      "employerListingUrl": "https://jobs.ashbyhq.com/mistral.ai/c3b7cbb4-a6d1-4e97-b735-f5c3609e711a",
+      "note": "First Europe-based Digital Natives team member, owning UK and Northern Europe AI-native accounts from pipeline and technical evaluation through close, launch and expansion.",
+      "outreachContacts": [
+        {
+          "name": "Jon Nicholson",
+          "title": "VP Revenue - Northern Europe at Mistral AI",
+          "url": "https://www.linkedin.com/in/jonathannicholson73/",
+          "type": "Relevant Northern Europe revenue leader",
+          "confidence": "High",
+          "evidence": "Authenticated LinkedIn evidence identifies Jon as Mistral AI's London-based VP Revenue for Northern Europe, leading GTM across UKI and the Nordics. This matches the vacancy's function and territory; direct hiring ownership is not inferred.",
+          "inMailSubject": "Mistral Digital Natives AE application",
+          "inMailMessage": "Hi Jon,\n\nI applied for the above role and wanted to put a face to the application:\n\n[PASTE LOOM LINK]\n\nIf it looks relevant, could you point me in the right direction?\n\nThanks so much,\n\nPhil"
+        },
+        {
+          "name": "Sam Crisp",
+          "title": "Talent Partner - GTM at Mistral AI",
+          "url": "https://www.linkedin.com/in/sam-crisp-2a155644/",
+          "type": "HR/recruitment contact",
+          "confidence": "High",
+          "evidence": "Authenticated LinkedIn evidence identifies Sam as a UK-based Mistral AI Talent Partner supporting GTM hiring across the UK and EMEA. Direct ownership of this vacancy is not inferred.",
+          "inMailSubject": "Mistral Digital Natives AE application",
+          "inMailMessage": "Hi Sam,\n\nI applied for the above role and wanted to put a face to the application:\n\n[PASTE LOOM LINK]\n\nIf it looks relevant, could you point me in the right direction?\n\nThanks so much,\n\nPhil"
+        }
+      ]
+    },
+    {
+      "id": "applied-linkedin-4497350332",
+      "age": "Applied 4 Dec 2026",
+      "company": "forgd.ai",
+      "role": "GTM - EMEA",
+      "route": "Application submitted through the employer link on LinkedIn",
+      "status": "Applied",
+      "listingUrl": "https://www.linkedin.com/jobs/view/4497350332/",
+      "listingTitle": "GTM - EMEA",
+      "availability": "open",
+      "availabilityCheckedAt": "2026-12-04",
+      "availabilityNote": "Verified live on LinkedIn and through the exact linked forgd.ai Ashby record on 4 Dec 2026.",
+      "employerListingUrl": "https://jobs.ashbyhq.com/forgd-ai/9590ca66-c157-421d-813e-adf3c8f74a42",
+      "note": "Early EMEA commercial hire owning enterprise Claude consulting new business, Anthropic co-selling, proposals, pricing, contracts and account expansion. UK work rights are required and sponsorship is unavailable.",
+      "outreachContacts": [
+        {
+          "name": "Peter Goodman",
+          "title": "Co-Founder at forgd.ai",
+          "url": "https://www.linkedin.com/in/pjgoodmanjnr/",
+          "type": "Relevant UK co-founder",
+          "confidence": "Medium",
+          "evidence": "Authenticated LinkedIn evidence identifies Peter as a UK-based forgd.ai Co-Founder. Company, geography and early commercial scope align, but no direct hiring remit or reporting line is inferred.",
+          "inMailSubject": "Forgd EMEA GTM application",
+          "inMailMessage": "Hi Peter,\n\nI applied for the above role and wanted to put a face to the application:\n\n[PASTE LOOM LINK]\n\nIf it looks relevant, could you point me in the right direction?\n\nThanks so much,\n\nPhil"
+        },
+        {
+          "name": "Alex Churchill",
+          "title": "Head of Talent at forgd.ai",
+          "url": "https://www.linkedin.com/in/forgd/",
+          "type": "Named job poster / HR-recruitment contact",
+          "confidence": "High",
+          "evidence": "The exact LinkedIn vacancy names Alex as its job poster, and his profile identifies him as forgd.ai's Head of Talent covering US and UK hiring. He is US-based; no UK-based recruitment contact was found.",
+          "inMailSubject": "Forgd EMEA GTM application",
+          "inMailMessage": "Hi Alex,\n\nI applied for the above role and wanted to put a face to the application:\n\n[PASTE LOOM LINK]\n\nIf it looks relevant, could you point me in the right direction?\n\nThanks so much,\n\nPhil"
+        }
+      ]
+    },
+    {
+      "id": "applied-linkedin-4498152630",
+      "age": "Applied 4 Dec 2026",
+      "company": "LaunchDarkly",
+      "role": "Corporate Account Executive - EMEA",
+      "route": "Application submitted on LaunchDarkly company site from LinkedIn listing",
+      "status": "Applied",
+      "listingUrl": "https://www.linkedin.com/jobs/view/4498152630/",
+      "listingTitle": "Corporate Account Executive - EMEA",
+      "availability": "open",
+      "availabilityCheckedAt": "2026-12-04",
+      "availabilityNote": "Verified live on LinkedIn and through the exact linked LaunchDarkly Greenhouse record on 4 Dec 2026.",
+      "employerListingUrl": "https://job-boards.greenhouse.io/launchdarkly/jobs/7978738003",
+      "note": "Full-cycle corporate sales role across EMEA covering outbound pipeline, discovery, value alignment, demos, proofs of concept, purchase, adoption and account expansion.",
+      "outreachContacts": [
+        {
+          "name": "Ravi Khera",
+          "title": "Vice President EMEA at LaunchDarkly",
+          "url": "https://www.linkedin.com/in/ravikhera/",
+          "type": "Relevant EMEA sales executive",
+          "confidence": "High",
+          "evidence": "Authenticated LinkedIn evidence identifies Ravi as LaunchDarkly's UK-based Vice President EMEA, leading EMEA sales across Enterprise, Mid-Market and Commercial markets. Direct hiring ownership is not inferred.",
+          "inMailSubject": "LaunchDarkly Corporate AE application",
+          "inMailMessage": "Hi Ravi,\n\nI applied for the above role and wanted to put a face to the application:\n\n[PASTE LOOM LINK]\n\nIf it looks relevant, could you point me in the right direction?\n\nThanks so much,\n\nPhil"
+        },
+        {
+          "name": "Michael Chater-Poole",
+          "title": "Senior GTM Recruiter at LaunchDarkly",
+          "url": "https://www.linkedin.com/in/recruitmentsalesmanager/",
+          "type": "HR/recruitment contact",
+          "confidence": "High",
+          "evidence": "Authenticated LinkedIn evidence identifies Michael as a UK-based LaunchDarkly Senior GTM Recruiter covering sales, solutions engineering and customer success. An EMEA-only remit is not inferred, nor is direct ownership of this vacancy.",
+          "inMailSubject": "LaunchDarkly Corporate AE application",
+          "inMailMessage": "Hi Michael,\n\nI applied for the above role and wanted to put a face to the application:\n\n[PASTE LOOM LINK]\n\nIf it looks relevant, could you point me in the right direction?\n\nThanks so much,\n\nPhil"
+        }
+      ]
     }
   ]
 }
