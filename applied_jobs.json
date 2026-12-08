@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T16:03:00Z",
+  "updatedAt": "2026-12-08T13:20:00Z",
   "jobs": [
     {
       "age": "1 month ago",
@@ -609,7 +609,7 @@
           "inMailMessage": "Hi Richard,\n\nI applied for the above role and wanted to put a face to the application:\n\n[PASTE LOOM LINK]\n\nIf it looks relevant, could you point me in the right direction?\n\nThanks so much,\n\nPhil"
         }
       ],
-      "ignored": true
+      "finished": true
     },
     {
       "id": "applied-linkedin-4491851259",
@@ -671,7 +671,7 @@
           "inMailMessage": "Hi Megan,\n\nI applied for the above role and wanted to put a face to the application:\n\n[PASTE LOOM LINK]\n\nIf it looks relevant, could you point me in the right direction?\n\nThanks so much,\n\nPhil"
         }
       ],
-      "ignored": true
+      "finished": true
     },
     {
       "id": "applied-linkedin-4471802201",
@@ -1138,7 +1138,8 @@
           "inMailMessage": "Hi Jody,\n\nI applied for the above role and wanted to put a face to the application:\n\n[PASTE LOOM LINK]\n\nIf it looks relevant, could you point me in the right direction?\n\nThanks so much,\n\nPhil"
         }
       ],
-      "employerListingUrl": "https://jobs.ashbyhq.com/ramp/1515fe6d-1d8e-475b-a5ee-cefe43e78cb7"
+      "employerListingUrl": "https://jobs.ashbyhq.com/ramp/1515fe6d-1d8e-475b-a5ee-cefe43e78cb7",
+      "finished": true
     },
     {
       "id": "applied-linkedin-4491395035",
@@ -1175,7 +1176,8 @@
         }
       ],
       "note": "The displayed LinkedIn title is Account Executive; the description calls it a Mid-Market Account Executive focused on small and mid-sized restaurant and hospitality businesses.",
-      "employerCareersUrl": "https://www.deliverect.com/en/careers"
+      "employerCareersUrl": "https://www.deliverect.com/en/careers",
+      "finished": true
     },
     {
       "id": "applied-linkedin-4494915941",
@@ -1248,7 +1250,8 @@
           "inMailMessage": "Hi Ole,\n\nI applied for the above role and wanted to put a face to the application:\n\n[PASTE LOOM LINK]\n\nIf it looks relevant, could you point me in the right direction?\n\nThanks so much,\n\nPhil"
         }
       ],
-      "employerListingUrl": "https://jobs.ashbyhq.com/axle-careers/b8defe23-9f66-48e8-90a5-a18c1345f06a"
+      "employerListingUrl": "https://jobs.ashbyhq.com/axle-careers/b8defe23-9f66-48e8-90a5-a18c1345f06a",
+      "finished": true
     },
     {
       "id": "applied-linkedin-4496324299",
@@ -1285,7 +1288,8 @@
           "inMailMessage": "Hi Shakira,\n\nI applied for the above role and wanted to put a face to the application:\n\n[PASTE LOOM LINK]\n\nIf it looks relevant, could you point me in the right direction?\n\nThanks so much,\n\nPhil"
         }
       ],
-      "employerListingUrl": "https://job-boards.greenhouse.io/spacexglobal/jobs/8962892002"
+      "employerListingUrl": "https://job-boards.greenhouse.io/spacexglobal/jobs/8962892002",
+      "finished": true
     },
     {
       "id": "applied-linkedin-4481745657",
@@ -1322,7 +1326,8 @@
           "inMailSubject": "Verkada EMEA AE application",
           "inMailMessage": "Hi Eve,\n\nI applied for the above role and wanted to put a face to the application:\n\n[PASTE LOOM LINK]\n\nIf it looks relevant, could you point me in the right direction?\n\nThanks so much,\n\nPhil"
         }
-      ]
+      ],
+      "finished": true
     },
     {
       "id": "applied-linkedin-4498255529",
@@ -1359,7 +1364,8 @@
           "inMailSubject": "Mistral Digital Natives AE application",
           "inMailMessage": "Hi Sam,\n\nI applied for the above role and wanted to put a face to the application:\n\n[PASTE LOOM LINK]\n\nIf it looks relevant, could you point me in the right direction?\n\nThanks so much,\n\nPhil"
         }
-      ]
+      ],
+      "finished": true
     },
     {
       "id": "applied-linkedin-4497350332",
@@ -1396,7 +1402,8 @@
           "inMailSubject": "Forgd EMEA GTM application",
           "inMailMessage": "Hi Alex,\n\nI applied for the above role and wanted to put a face to the application:\n\n[PASTE LOOM LINK]\n\nIf it looks relevant, could you point me in the right direction?\n\nThanks so much,\n\nPhil"
         }
-      ]
+      ],
+      "finished": true
     },
     {
       "id": "applied-linkedin-4498152630",
@@ -1432,6 +1439,44 @@
           "evidence": "Authenticated LinkedIn evidence identifies Michael as a UK-based LaunchDarkly Senior GTM Recruiter covering sales, solutions engineering and customer success. An EMEA-only remit is not inferred, nor is direct ownership of this vacancy.",
           "inMailSubject": "LaunchDarkly Corporate AE application",
           "inMailMessage": "Hi Michael,\n\nI applied for the above role and wanted to put a face to the application:\n\n[PASTE LOOM LINK]\n\nIf it looks relevant, could you point me in the right direction?\n\nThanks so much,\n\nPhil"
+        }
+      ],
+      "finished": true
+    },
+    {
+      "id": "applied-linkedin-4498601632",
+      "age": "Applied 8 Dec 2026",
+      "company": "Granola",
+      "role": "Account Executive",
+      "route": "Application submitted on Granola company site from LinkedIn listing",
+      "status": "Applied",
+      "listingUrl": "https://www.linkedin.com/jobs/view/4498601632/",
+      "listingTitle": "Account Executive",
+      "availability": "open",
+      "availabilityCheckedAt": "2026-12-08",
+      "availabilityNote": "Verified live on LinkedIn and through the exact linked Granola Ashby record on 8 Dec 2026.",
+      "employerListingUrl": "https://jobs.ashbyhq.com/granola/9225d189-4f9a-4357-822f-4e585982757b",
+      "note": "Early sales-team hire based in Old Street, London, working five days per week in person. Owns inbound enterprise opportunities through closed-won, including security, procurement, legal and vendor-management stages, plus warm outreach to high-usage free customers. Requires 5+ years selling SaaS in product-led-growth companies.",
+      "outreachContacts": [
+        {
+          "name": "Bardia Shahali",
+          "title": "VP of Sales at Granola",
+          "url": "https://www.linkedin.com/in/bardiashahali/",
+          "type": "Relevant global sales decision-maker",
+          "confidence": "High",
+          "evidence": "Authenticated LinkedIn evidence identifies Bardia as Granola's VP of Sales, states that he is building its global sales team and visibly mentions hiring in London. This directly aligns with the role's sales function and location; no reporting line is inferred.",
+          "inMailSubject": "Granola Account Executive application",
+          "inMailMessage": "Hi Bardia,\n\nI applied for the above role and wanted to put a face to the application:\n\n[PASTE LOOM LINK]\n\nIf it looks relevant, could you point me in the right direction?\n\nThanks so much,\n\nPhil"
+        },
+        {
+          "name": "David Wilkie",
+          "title": "Hiring at Granola",
+          "url": "https://www.linkedin.com/in/david-wilkie/",
+          "type": "HR/recruitment contact",
+          "confidence": "Medium",
+          "evidence": "Authenticated LinkedIn evidence identifies David as London-based and hiring at Granola, with visible activity about Granola hiring in London and San Francisco. Direct ownership of this Account Executive vacancy is not inferred.",
+          "inMailSubject": "Granola Account Executive application",
+          "inMailMessage": "Hi David,\n\nI applied for the above role and wanted to put a face to the application:\n\n[PASTE LOOM LINK]\n\nIf it looks relevant, could you point me in the right direction?\n\nThanks so much,\n\nPhil"
         }
       ]
     }
